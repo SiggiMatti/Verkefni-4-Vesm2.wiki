@@ -1,5 +1,5 @@
 # Verkefni 4
-* [Sýnidæmi 1](https://www.tinkercad.com/things/dt4GlH0ggjj-terrific-jaagub/editel?tenant=circuits)  
+* [Sýnidæmi 1](https://www.tinkercad.com/things/dt4GlH0ggjj-verkefni-42)  
 * [Sýnidæmi 2](https://www.tinkercad.com/things/fWviqWWMo1k-verkefni-43)  
 * [Communication between two Arduino Boards](https://www.tinkercad.com/things/9cLDQRXVTlH-verkefni-41)  
 * Hvað er átt við með samstilltum (e. synchronous) samskiptastaðli?  
