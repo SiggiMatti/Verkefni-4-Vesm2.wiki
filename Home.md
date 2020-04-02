@@ -14,5 +14,5 @@ Talan 8 er addressan á slave arduino-inum og það er mikilvægt að taka það
 * Hvað þýðir að það er engin tala í Master kóðanum?  
 Ef að addressan er ekki tekin fram þá verður arduinoinn master sem að þetta er skrifað í.
 4.  
-[MPU6050 í virkni](https://github.com/SiggiMatti/Verkefni-4-Vesm2/blob/master/IMG_88423623.MOV)
+* [MPU6050 í virkni](https://github.com/SiggiMatti/Verkefni-4-Vesm2/blob/master/IMG_88423623.MOV)
 
