@@ -1,4 +1,7 @@
 # Verkefni 4
+* [Sýnidæmi 1](https://www.tinkercad.com/things/dt4GlH0ggjj-terrific-jaagub/editel?tenant=circuits)  
+* [Sýnidæmi 2](https://www.tinkercad.com/things/fWviqWWMo1k-verkefni-43)  
+* [Communication between two Arduino Boards](https://www.tinkercad.com/things/9cLDQRXVTlH-verkefni-41)  
 * Hvað er átt við með samstilltum (e. synchronous) samskiptastaðli?  
 Samstilltur samskiptastaðli þýðir að bæði tækin sem að eru að hafa samskipti verða að hafa sama klukku merki. Það hefur aðeins tvo víra, einn fyrir klukkuna og einn til þess að senda og taka á móti upplýsingum.  
 * Hver er munurinn á SDA og SCL?  
